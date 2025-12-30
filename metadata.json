@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ScanMaster Pro",
+  "description": "A high-performance mobile-first product scanner and history tracker. Scan barcodes to reveal detailed product information and keep a history of your scans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
